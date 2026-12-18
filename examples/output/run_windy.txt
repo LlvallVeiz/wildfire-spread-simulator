@@ -1,0 +1,1 @@
+windy: area=142.38 ha perimeter=7380.0 m max_spread=976.7 m ROS=3.49 m/min burned_cells=1582

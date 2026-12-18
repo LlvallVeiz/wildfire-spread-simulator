@@ -1,0 +1,4 @@
+windy area     : 142.38 ha
+firebreak area : 58.77 ha
+reduction      : 58.7%
+burned cells east of firebreak: 0

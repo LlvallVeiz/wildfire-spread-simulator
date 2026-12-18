@@ -1,0 +1,4 @@
+calm       area=  96.48 ha  ROS=2.47 m/min  centroid_col=41.70  risk=moderate
+windy      area= 142.38 ha  ROS=3.49 m/min  centroid_col=48.38  risk=high
+dry-windy  area= 199.71 ha  ROS=3.87 m/min  centroid_col=46.04  risk=high
+firebreak  area=  58.77 ha  ROS=2.47 m/min  centroid_col=39.02  risk=moderate

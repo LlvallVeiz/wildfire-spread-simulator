@@ -1,0 +1,106 @@
+[
+  {
+    "burned_cells": 1072,
+    "area_ha": 96.48,
+    "perimeter_m": 8460.0,
+    "max_spread_m": 692.6,
+    "rate_of_spread_m_per_min": 2.47,
+    "centroid_row": 38.68,
+    "centroid_col": 41.7,
+    "extent_cells": {
+      "north": 23,
+      "south": 18,
+      "east": 20,
+      "west": 16
+    },
+    "duration_min": 280.0,
+    "scenario": "calm",
+    "seed": 42,
+    "steps_run": 28,
+    "counts": {
+      "unburned": 5328,
+      "burning": 252,
+      "burned": 820,
+      "firebreak": 0
+    },
+    "extinguished_by_suppression": 0
+  },
+  {
+    "burned_cells": 1582,
+    "area_ha": 142.38,
+    "perimeter_m": 7380.0,
+    "max_spread_m": 976.7,
+    "rate_of_spread_m_per_min": 3.49,
+    "centroid_row": 40.25,
+    "centroid_col": 48.38,
+    "extent_cells": {
+      "north": 23,
+      "south": 24,
+      "east": 28,
+      "west": 15
+    },
+    "duration_min": 280.0,
+    "scenario": "windy",
+    "seed": 42,
+    "steps_run": 28,
+    "counts": {
+      "unburned": 4818,
+      "burning": 337,
+      "burned": 1245,
+      "firebreak": 0
+    },
+    "extinguished_by_suppression": 0
+  },
+  {
+    "burned_cells": 2219,
+    "area_ha": 199.71,
+    "perimeter_m": 7740.0,
+    "max_spread_m": 1083.7,
+    "rate_of_spread_m_per_min": 3.87,
+    "centroid_row": 40.08,
+    "centroid_col": 46.04,
+    "extent_cells": {
+      "north": 26,
+      "south": 26,
+      "east": 28,
+      "west": 21
+    },
+    "duration_min": 280.0,
+    "scenario": "dry-windy",
+    "seed": 42,
+    "steps_run": 28,
+    "counts": {
+      "unburned": 4181,
+      "burning": 453,
+      "burned": 1766,
+      "firebreak": 0
+    },
+    "extinguished_by_suppression": 0
+  },
+  {
+    "burned_cells": 653,
+    "area_ha": 58.77,
+    "perimeter_m": 4980.0,
+    "max_spread_m": 692.6,
+    "rate_of_spread_m_per_min": 2.47,
+    "centroid_row": 40.13,
+    "centroid_col": 39.02,
+    "extent_cells": {
+      "north": 21,
+      "south": 22,
+      "east": 7,
+      "west": 13
+    },
+    "duration_min": 280.0,
+    "scenario": "firebreak",
+    "seed": 42,
+    "steps_run": 28,
+    "counts": {
+      "unburned": 5587,
+      "burning": 122,
+      "burned": 531,
+      "firebreak": 160
+    },
+    "extinguished_by_suppression": 0
+  }
+]
